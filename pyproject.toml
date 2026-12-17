@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spansieve"
+description = "Spot trace fan-out and heavy parents in local OTLP files."
+version = "0.1.0"
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+spansieve = "spansieve:main"
+
+[tool.setuptools]
+py-modules = ["spansieve"]

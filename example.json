@@ -1,0 +1,15 @@
+{
+  "traces": 1,
+  "unique_spans": 5,
+  "duplicates": 1,
+  "over_budget": 1,
+  "ranked": [
+    {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "spans": 5,
+      "max_direct_children": 4,
+      "parent_id": "0000000000000001",
+      "over_budget": true
+    }
+  ]
+}
